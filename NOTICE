@@ -7,7 +7,7 @@ by Arnaud GENTY, licensed under the Apache License, Version 2.0.
 Changes: migration from AngularJS to React for Grafana 13 and new features
 (several metrics per rule, map background, in-panel editing, new tooltips,
 rule templates, color events, languages, among others; see CHANGELOG.md), by
-Juan A. Nuñez (sancho20@gmail.com) with the help of Claude (Anthropic). The
+Juan A. Nuñez (grafana.flowcharting.react@gmail.com) with the help of Claude (Anthropic). The
 original design and code belong to Arnaud GENTY.
 
 Third-party components

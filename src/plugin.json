@@ -8,7 +8,7 @@
     "description": "Colors, animates and annotates a draw.io diagram with your metrics. React port of FlowCharting by Arnaud GENTY (https://github.com/algenty/grafana-flowcharting) for Grafana 13+. Independent, unsigned project. / Colorea, anima y anota un diagrama de draw.io con tus métricas. Migración a React de FlowCharting, de Arnaud GENTY, para Grafana 13+. Proyecto independiente y sin firmar. Apache-2.0.",
     "author": {
       "name": "Juan A. Nuñez (React migration of FlowCharting by Arnaud GENTY)",
-      "email": "sancho20@gmail.com"
+      "email": "grafana.flowcharting.react@gmail.com"
     },
     "logos": {
       "small": "img/flowcharting-react.svg",
