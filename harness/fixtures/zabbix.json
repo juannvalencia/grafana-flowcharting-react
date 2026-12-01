@@ -1,0 +1,92 @@
+{
+ "panel": {
+  "id": 1,
+  "type": "agenty-flowcharting-panel",
+  "title": "Zabbix",
+  "fieldConfig": {
+   "defaults": {},
+   "overrides": []
+  },
+  "options": {
+   "version": "1.0.3",
+   "flowchartsData": {
+    "flowcharts": [
+     {
+      "name": "Main",
+      "type": "xml",
+      "xml": "<mxGraphModel><root><mxCell id=\"0\"/><mxCell id=\"1\" parent=\"0\"/>\n<mxCell id=\"fw\" value=\"FW Fortigate\" style=\"rounded=0;whiteSpace=wrap;html=1;fillColor=#A153A0;strokeColor=#ffffff;verticalLabelPosition=bottom;verticalAlign=top;\" vertex=\"1\" parent=\"1\"><mxGeometry x=\"300\" y=\"40\" width=\"80\" height=\"60\" as=\"geometry\"/></mxCell>\n<mxCell id=\"sw\" value=\"Switch\" style=\"rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;verticalLabelPosition=bottom;verticalAlign=top;\" vertex=\"1\" parent=\"1\"><mxGeometry x=\"20\" y=\"40\" width=\"80\" height=\"60\" as=\"geometry\"/></mxCell>\n<mxCell id=\"link\" value=\"18.4\" style=\"endArrow=classic;startArrow=classic;html=1;rounded=0;fillColor=#008a00;strokeColor=#005700;\" edge=\"1\" parent=\"1\" source=\"sw\" target=\"fw\"><mxGeometry relative=\"1\" as=\"geometry\"/></mxCell>\n<mxCell id=\"adaptive\" value=\"adaptive\" style=\"text;html=1;fontColor=light-dark(#111111,#EEEEEE);strokeColor=default;\" vertex=\"1\" parent=\"1\"><mxGeometry x=\"150\" y=\"140\" width=\"80\" height=\"30\" as=\"geometry\"/></mxCell>\n</root></mxGraphModel>",
+      "colors": "auto",
+      "scale": true,
+      "center": true,
+      "lock": true,
+      "enableAnim": true,
+      "tooltip": true
+     }
+    ]
+   },
+   "rulesData": {
+    "rulesData": []
+   }
+  }
+ },
+ "frames": [
+  {
+   "refId": "A",
+   "name": "CPU Usage for all process",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      10,
+      18.4
+     ],
+     "labels": {
+      "host": "HOST02",
+      "item": "CPU Usage for all process"
+     },
+     "config": {
+      "displayNameFromDS": "CPU Usage for all process"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "B",
+   "name": "CPU Usage for all process",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      5,
+      7
+     ],
+     "labels": {
+      "host": "HOST01",
+      "item": "CPU Usage for all process"
+     },
+     "config": {
+      "displayNameFromDS": "CPU Usage for all process"
+     }
+    }
+   ]
+  }
+ ]
+}

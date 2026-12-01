@@ -1,0 +1,56 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Typecheck, lint, tests, build, e2e (harness), package
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      # Plain `npm ci` fails with ERESOLVE (react 19 vs the react ^18 peer of @grafana/scenes, dev only).
+      # Install scripts stay disabled by .npmrc (ignore-scripts=true).
+      - name: Install dependencies
+        run: npm ci --legacy-peer-deps
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Lint (src)
+        run: npx eslint src
+
+      - name: Unit tests
+        run: npm run test:ci
+
+      - name: Install Chromium for Playwright
+        run: npx playwright install --with-deps chromium
+
+      - name: e2e (test harness, not a real Grafana)
+        run: bash scripts/e2e-harness.sh
+
+      - name: Package
+        run: bash scripts/package.sh
+
+      - name: Archive ZIP
+        uses: actions/upload-artifact@v7
+        with:
+          name: flowcharting-react-panel-zip
+          path: flowcharting-react-panel-*.zip
+          retention-days: 14

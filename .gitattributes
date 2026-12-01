@@ -1,0 +1,8 @@
+# LF in the repository on every platform
+* text=auto eol=lf
+*.sh text eol=lf
+*.png binary
+*.gif binary
+*.zip binary
+# third-party files, kept as they are
+src/libs/** -text linguist-vendored

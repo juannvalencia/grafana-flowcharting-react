@@ -1,0 +1,2354 @@
+{
+ "panel": {
+  "id": 1,
+  "type": "agenty-flowcharting-panel",
+  "title": "Zabbix many",
+  "fieldConfig": {
+   "defaults": {},
+   "overrides": []
+  },
+  "options": {
+   "version": "1.0.3",
+   "flowchartsData": {
+    "flowcharts": [
+     {
+      "name": "Main",
+      "type": "xml",
+      "xml": "<mxGraphModel><root><mxCell id=\"0\"/><mxCell id=\"1\" parent=\"0\"/>\n<mxCell id=\"fw\" value=\"FW Fortigate\" style=\"rounded=0;whiteSpace=wrap;html=1;fillColor=#A153A0;strokeColor=#ffffff;verticalLabelPosition=bottom;verticalAlign=top;\" vertex=\"1\" parent=\"1\"><mxGeometry x=\"300\" y=\"40\" width=\"80\" height=\"60\" as=\"geometry\"/></mxCell>\n<mxCell id=\"sw\" value=\"Switch\" style=\"rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;verticalLabelPosition=bottom;verticalAlign=top;\" vertex=\"1\" parent=\"1\"><mxGeometry x=\"20\" y=\"40\" width=\"80\" height=\"60\" as=\"geometry\"/></mxCell>\n<mxCell id=\"link\" value=\"18.4\" style=\"endArrow=classic;startArrow=classic;html=1;rounded=0;fillColor=#008a00;strokeColor=#005700;\" edge=\"1\" parent=\"1\" source=\"sw\" target=\"fw\"><mxGeometry relative=\"1\" as=\"geometry\"/></mxCell>\n<mxCell id=\"adaptive\" value=\"adaptive\" style=\"text;html=1;fontColor=light-dark(#111111,#EEEEEE);strokeColor=default;\" vertex=\"1\" parent=\"1\"><mxGeometry x=\"150\" y=\"140\" width=\"80\" height=\"30\" as=\"geometry\"/></mxCell>\n</root></mxGraphModel>",
+      "colors": "auto",
+      "scale": true,
+      "center": true,
+      "lock": true,
+      "enableAnim": true,
+      "tooltip": true
+     }
+    ]
+   },
+   "rulesData": {
+    "rulesData": []
+   }
+  }
+ },
+ "frames": [
+  {
+   "refId": "A",
+   "name": "CPU Usage for all process",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV01",
+      "item": "CPU Usage for all process"
+     },
+     "config": {
+      "displayNameFromDS": "SRV01: CPU Usage for all process"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "system.cpu.load",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV01",
+      "item": "system.cpu.load"
+     },
+     "config": {
+      "displayNameFromDS": "SRV01: system.cpu.load"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Memory used",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV01",
+      "item": "Memory used"
+     },
+     "config": {
+      "displayNameFromDS": "SRV01: Memory used"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Free disk space on C:",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV01",
+      "item": "Free disk space on C:"
+     },
+     "config": {
+      "displayNameFromDS": "SRV01: Free disk space on C:"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Ping response time",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV01",
+      "item": "Ping response time"
+     },
+     "config": {
+      "displayNameFromDS": "SRV01: Ping response time"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "CPU Usage for all process",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV02",
+      "item": "CPU Usage for all process"
+     },
+     "config": {
+      "displayNameFromDS": "SRV02: CPU Usage for all process"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "system.cpu.load",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV02",
+      "item": "system.cpu.load"
+     },
+     "config": {
+      "displayNameFromDS": "SRV02: system.cpu.load"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Memory used",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV02",
+      "item": "Memory used"
+     },
+     "config": {
+      "displayNameFromDS": "SRV02: Memory used"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Free disk space on C:",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV02",
+      "item": "Free disk space on C:"
+     },
+     "config": {
+      "displayNameFromDS": "SRV02: Free disk space on C:"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Ping response time",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV02",
+      "item": "Ping response time"
+     },
+     "config": {
+      "displayNameFromDS": "SRV02: Ping response time"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "CPU Usage for all process",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV03",
+      "item": "CPU Usage for all process"
+     },
+     "config": {
+      "displayNameFromDS": "SRV03: CPU Usage for all process"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "system.cpu.load",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV03",
+      "item": "system.cpu.load"
+     },
+     "config": {
+      "displayNameFromDS": "SRV03: system.cpu.load"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Memory used",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV03",
+      "item": "Memory used"
+     },
+     "config": {
+      "displayNameFromDS": "SRV03: Memory used"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Free disk space on C:",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV03",
+      "item": "Free disk space on C:"
+     },
+     "config": {
+      "displayNameFromDS": "SRV03: Free disk space on C:"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Ping response time",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV03",
+      "item": "Ping response time"
+     },
+     "config": {
+      "displayNameFromDS": "SRV03: Ping response time"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "CPU Usage for all process",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV04",
+      "item": "CPU Usage for all process"
+     },
+     "config": {
+      "displayNameFromDS": "SRV04: CPU Usage for all process"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "system.cpu.load",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV04",
+      "item": "system.cpu.load"
+     },
+     "config": {
+      "displayNameFromDS": "SRV04: system.cpu.load"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Memory used",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV04",
+      "item": "Memory used"
+     },
+     "config": {
+      "displayNameFromDS": "SRV04: Memory used"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Free disk space on C:",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV04",
+      "item": "Free disk space on C:"
+     },
+     "config": {
+      "displayNameFromDS": "SRV04: Free disk space on C:"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Ping response time",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV04",
+      "item": "Ping response time"
+     },
+     "config": {
+      "displayNameFromDS": "SRV04: Ping response time"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "CPU Usage for all process",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV05",
+      "item": "CPU Usage for all process"
+     },
+     "config": {
+      "displayNameFromDS": "SRV05: CPU Usage for all process"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "system.cpu.load",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV05",
+      "item": "system.cpu.load"
+     },
+     "config": {
+      "displayNameFromDS": "SRV05: system.cpu.load"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Memory used",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV05",
+      "item": "Memory used"
+     },
+     "config": {
+      "displayNameFromDS": "SRV05: Memory used"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Free disk space on C:",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV05",
+      "item": "Free disk space on C:"
+     },
+     "config": {
+      "displayNameFromDS": "SRV05: Free disk space on C:"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Ping response time",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV05",
+      "item": "Ping response time"
+     },
+     "config": {
+      "displayNameFromDS": "SRV05: Ping response time"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "CPU Usage for all process",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV06",
+      "item": "CPU Usage for all process"
+     },
+     "config": {
+      "displayNameFromDS": "SRV06: CPU Usage for all process"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "system.cpu.load",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV06",
+      "item": "system.cpu.load"
+     },
+     "config": {
+      "displayNameFromDS": "SRV06: system.cpu.load"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Memory used",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV06",
+      "item": "Memory used"
+     },
+     "config": {
+      "displayNameFromDS": "SRV06: Memory used"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Free disk space on C:",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV06",
+      "item": "Free disk space on C:"
+     },
+     "config": {
+      "displayNameFromDS": "SRV06: Free disk space on C:"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Ping response time",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV06",
+      "item": "Ping response time"
+     },
+     "config": {
+      "displayNameFromDS": "SRV06: Ping response time"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "CPU Usage for all process",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV07",
+      "item": "CPU Usage for all process"
+     },
+     "config": {
+      "displayNameFromDS": "SRV07: CPU Usage for all process"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "system.cpu.load",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV07",
+      "item": "system.cpu.load"
+     },
+     "config": {
+      "displayNameFromDS": "SRV07: system.cpu.load"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Memory used",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV07",
+      "item": "Memory used"
+     },
+     "config": {
+      "displayNameFromDS": "SRV07: Memory used"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Free disk space on C:",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV07",
+      "item": "Free disk space on C:"
+     },
+     "config": {
+      "displayNameFromDS": "SRV07: Free disk space on C:"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Ping response time",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV07",
+      "item": "Ping response time"
+     },
+     "config": {
+      "displayNameFromDS": "SRV07: Ping response time"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "CPU Usage for all process",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV08",
+      "item": "CPU Usage for all process"
+     },
+     "config": {
+      "displayNameFromDS": "SRV08: CPU Usage for all process"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "system.cpu.load",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV08",
+      "item": "system.cpu.load"
+     },
+     "config": {
+      "displayNameFromDS": "SRV08: system.cpu.load"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Memory used",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV08",
+      "item": "Memory used"
+     },
+     "config": {
+      "displayNameFromDS": "SRV08: Memory used"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Free disk space on C:",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV08",
+      "item": "Free disk space on C:"
+     },
+     "config": {
+      "displayNameFromDS": "SRV08: Free disk space on C:"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Ping response time",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV08",
+      "item": "Ping response time"
+     },
+     "config": {
+      "displayNameFromDS": "SRV08: Ping response time"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "CPU Usage for all process",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV09",
+      "item": "CPU Usage for all process"
+     },
+     "config": {
+      "displayNameFromDS": "SRV09: CPU Usage for all process"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "system.cpu.load",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV09",
+      "item": "system.cpu.load"
+     },
+     "config": {
+      "displayNameFromDS": "SRV09: system.cpu.load"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Memory used",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV09",
+      "item": "Memory used"
+     },
+     "config": {
+      "displayNameFromDS": "SRV09: Memory used"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Free disk space on C:",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV09",
+      "item": "Free disk space on C:"
+     },
+     "config": {
+      "displayNameFromDS": "SRV09: Free disk space on C:"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Ping response time",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV09",
+      "item": "Ping response time"
+     },
+     "config": {
+      "displayNameFromDS": "SRV09: Ping response time"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "CPU Usage for all process",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV10",
+      "item": "CPU Usage for all process"
+     },
+     "config": {
+      "displayNameFromDS": "SRV10: CPU Usage for all process"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "system.cpu.load",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV10",
+      "item": "system.cpu.load"
+     },
+     "config": {
+      "displayNameFromDS": "SRV10: system.cpu.load"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Memory used",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV10",
+      "item": "Memory used"
+     },
+     "config": {
+      "displayNameFromDS": "SRV10: Memory used"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Free disk space on C:",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV10",
+      "item": "Free disk space on C:"
+     },
+     "config": {
+      "displayNameFromDS": "SRV10: Free disk space on C:"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Ping response time",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV10",
+      "item": "Ping response time"
+     },
+     "config": {
+      "displayNameFromDS": "SRV10: Ping response time"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "CPU Usage for all process",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV11",
+      "item": "CPU Usage for all process"
+     },
+     "config": {
+      "displayNameFromDS": "SRV11: CPU Usage for all process"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "system.cpu.load",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV11",
+      "item": "system.cpu.load"
+     },
+     "config": {
+      "displayNameFromDS": "SRV11: system.cpu.load"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Memory used",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV11",
+      "item": "Memory used"
+     },
+     "config": {
+      "displayNameFromDS": "SRV11: Memory used"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Free disk space on C:",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV11",
+      "item": "Free disk space on C:"
+     },
+     "config": {
+      "displayNameFromDS": "SRV11: Free disk space on C:"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Ping response time",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV11",
+      "item": "Ping response time"
+     },
+     "config": {
+      "displayNameFromDS": "SRV11: Ping response time"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "CPU Usage for all process",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV12",
+      "item": "CPU Usage for all process"
+     },
+     "config": {
+      "displayNameFromDS": "SRV12: CPU Usage for all process"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "system.cpu.load",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV12",
+      "item": "system.cpu.load"
+     },
+     "config": {
+      "displayNameFromDS": "SRV12: system.cpu.load"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Memory used",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV12",
+      "item": "Memory used"
+     },
+     "config": {
+      "displayNameFromDS": "SRV12: Memory used"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Free disk space on C:",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV12",
+      "item": "Free disk space on C:"
+     },
+     "config": {
+      "displayNameFromDS": "SRV12: Free disk space on C:"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Ping response time",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV12",
+      "item": "Ping response time"
+     },
+     "config": {
+      "displayNameFromDS": "SRV12: Ping response time"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "CPU Usage for all process",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV13",
+      "item": "CPU Usage for all process"
+     },
+     "config": {
+      "displayNameFromDS": "SRV13: CPU Usage for all process"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "system.cpu.load",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV13",
+      "item": "system.cpu.load"
+     },
+     "config": {
+      "displayNameFromDS": "SRV13: system.cpu.load"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Memory used",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV13",
+      "item": "Memory used"
+     },
+     "config": {
+      "displayNameFromDS": "SRV13: Memory used"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Free disk space on C:",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV13",
+      "item": "Free disk space on C:"
+     },
+     "config": {
+      "displayNameFromDS": "SRV13: Free disk space on C:"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Ping response time",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV13",
+      "item": "Ping response time"
+     },
+     "config": {
+      "displayNameFromDS": "SRV13: Ping response time"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "CPU Usage for all process",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV14",
+      "item": "CPU Usage for all process"
+     },
+     "config": {
+      "displayNameFromDS": "SRV14: CPU Usage for all process"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "system.cpu.load",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV14",
+      "item": "system.cpu.load"
+     },
+     "config": {
+      "displayNameFromDS": "SRV14: system.cpu.load"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Memory used",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV14",
+      "item": "Memory used"
+     },
+     "config": {
+      "displayNameFromDS": "SRV14: Memory used"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Free disk space on C:",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV14",
+      "item": "Free disk space on C:"
+     },
+     "config": {
+      "displayNameFromDS": "SRV14: Free disk space on C:"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Ping response time",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV14",
+      "item": "Ping response time"
+     },
+     "config": {
+      "displayNameFromDS": "SRV14: Ping response time"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "CPU Usage for all process",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV15",
+      "item": "CPU Usage for all process"
+     },
+     "config": {
+      "displayNameFromDS": "SRV15: CPU Usage for all process"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "system.cpu.load",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV15",
+      "item": "system.cpu.load"
+     },
+     "config": {
+      "displayNameFromDS": "SRV15: system.cpu.load"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Memory used",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV15",
+      "item": "Memory used"
+     },
+     "config": {
+      "displayNameFromDS": "SRV15: Memory used"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Free disk space on C:",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV15",
+      "item": "Free disk space on C:"
+     },
+     "config": {
+      "displayNameFromDS": "SRV15: Free disk space on C:"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Ping response time",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV15",
+      "item": "Ping response time"
+     },
+     "config": {
+      "displayNameFromDS": "SRV15: Ping response time"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "CPU Usage for all process",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV16",
+      "item": "CPU Usage for all process"
+     },
+     "config": {
+      "displayNameFromDS": "SRV16: CPU Usage for all process"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "system.cpu.load",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV16",
+      "item": "system.cpu.load"
+     },
+     "config": {
+      "displayNameFromDS": "SRV16: system.cpu.load"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Memory used",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV16",
+      "item": "Memory used"
+     },
+     "config": {
+      "displayNameFromDS": "SRV16: Memory used"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Free disk space on C:",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV16",
+      "item": "Free disk space on C:"
+     },
+     "config": {
+      "displayNameFromDS": "SRV16: Free disk space on C:"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "A",
+   "name": "Ping response time",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      1,
+      2
+     ],
+     "labels": {
+      "host": "SRV16",
+      "item": "Ping response time"
+     },
+     "config": {
+      "displayNameFromDS": "SRV16: Ping response time"
+     }
+    }
+   ]
+  }
+ ]
+}

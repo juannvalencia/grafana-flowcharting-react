@@ -1,0 +1,21 @@
+<!doctype html>
+<html><body>
+<p id="status">mock draw.io editor</p>
+<script>
+  // Emulates the embed JSON protocol of draw.io (init -> load -> save/exit)
+  const parentWin = window.opener;
+  const params = new URLSearchParams(location.search);
+  window.addEventListener('message', function (e) {
+    if (e.source !== parentWin) return;
+    const msg = JSON.parse(e.data);
+    if (msg.action === 'load') {
+      document.getElementById('status').textContent = 'loaded ' + msg.xml.length;
+      const xml = msg.xml.replace('Server 1', 'Edited by drawio');
+      setTimeout(function () {
+        parentWin.postMessage(JSON.stringify({ event: 'save', xml: xml, exit: true, proto: params.get('proto') }), '*');
+      }, Number(params.get('delay') || 300));
+    }
+  });
+  setTimeout(function () { parentWin.postMessage(JSON.stringify({ event: 'init' }), '*'); }, 200);
+</script>
+</body></html>

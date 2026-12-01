@@ -1,0 +1,295 @@
+{
+ "panel": {
+  "id": 2,
+  "type": "agenty-flowcharting-panel",
+  "title": "Migrated 0.9.0 panel",
+  "gridPos": {
+   "h": 10,
+   "w": 12,
+   "x": 0,
+   "y": 0
+  },
+  "datasource": null,
+  "targets": [
+   {
+    "refId": "A"
+   }
+  ],
+  "format": "short",
+  "valueName": "current",
+  "newFlag": false,
+  "version": "0.9.0",
+  "graphId": "flowchart_2",
+  "flowchartsData": {
+   "flowcharts": [
+    {
+     "name": "Main",
+     "xml": "<mxGraphModel dx=\"1000\" dy=\"600\" grid=\"1\" gridSize=\"10\"><root><mxCell id=\"0\"/><mxCell id=\"1\" parent=\"0\"/><mxCell id=\"srv1\" value=\"Server 1\" style=\"rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;\" vertex=\"1\" parent=\"1\"><mxGeometry x=\"40\" y=\"40\" width=\"120\" height=\"60\" as=\"geometry\"/></mxCell><mxCell id=\"srv2\" value=\"Server 2\" style=\"rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;\" vertex=\"1\" parent=\"1\"><mxGeometry x=\"300\" y=\"40\" width=\"120\" height=\"60\" as=\"geometry\"/></mxCell><mxCell id=\"db\" value=\"Database\" style=\"shape=cylinder;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;\" vertex=\"1\" parent=\"1\"><mxGeometry x=\"180\" y=\"180\" width=\"80\" height=\"80\" as=\"geometry\"/></mxCell><mxCell id=\"e1\" style=\"endArrow=classic;html=1;strokeWidth=3;\" edge=\"1\" parent=\"1\" source=\"srv1\" target=\"srv2\"><mxGeometry relative=\"1\" as=\"geometry\"/></mxCell><mxCell id=\"t1\" value=\"Alarm text\" style=\"text;html=1;\" vertex=\"1\" parent=\"1\"><mxGeometry x=\"40\" y=\"200\" width=\"100\" height=\"30\" as=\"geometry\"/></mxCell><mxCell id=\"host\" value=\"$host\" style=\"text;html=1;\" vertex=\"1\" parent=\"1\"><mxGeometry x=\"300\" y=\"200\" width=\"100\" height=\"30\" as=\"geometry\"/></mxCell></root></mxGraphModel>",
+     "csv": "",
+     "download": true,
+     "type": "xml",
+     "url": "/fixtures/diagram.xml",
+     "zoom": "100%",
+     "center": true,
+     "scale": true,
+     "lock": true,
+     "allowDrawio": false,
+     "enableAnim": false,
+     "tooltip": true,
+     "grid": false,
+     "bgColor": null,
+     "editorUrl": "https://www.draw.io",
+     "editorTheme": "dark"
+    }
+   ]
+  },
+  "rulesData": {
+   "rulesData": [
+    {
+     "order": 1,
+     "pattern": "cpu_srv1",
+     "alias": "CPU",
+     "unit": "percent",
+     "type": "number",
+     "metricType": "serie",
+     "aggregation": "current",
+     "decimals": 0,
+     "colors": [
+      "rgba(50, 172, 45, 0.97)",
+      "rgba(237, 129, 40, 0.89)",
+      "rgba(245, 54, 54, 0.9)"
+     ],
+     "thresholds": [
+      50,
+      80
+     ],
+     "invert": true,
+     "tooltip": true,
+     "tooltipOn": "a",
+     "tpGraph": true,
+     "tooltipColors": true,
+     "reduce": true,
+     "hidden": false,
+     "shapeProp": "id",
+     "shapeRegEx": true,
+     "shapeData": [
+      {
+       "pattern": "srv1",
+       "hidden": false,
+       "style": "fillColor",
+       "colorOn": "a"
+      }
+     ],
+     "textProp": "id",
+     "textRegEx": true,
+     "textData": [
+      {
+       "pattern": "srv1",
+       "hidden": false,
+       "textReplace": "anl",
+       "textPattern": "/.*/",
+       "textOn": "wmd"
+      }
+     ],
+     "linkProp": "id",
+     "linkRegEx": true,
+     "linkData": [],
+     "eventProp": "id",
+     "eventRegEx": false,
+     "eventData": [
+      {
+       "pattern": "e1",
+       "hidden": false,
+       "style": "class_mxEdgeFlow",
+       "eventOn": -1,
+       "value": "300"
+      },
+      {
+       "pattern": "t1",
+       "hidden": false,
+       "style": "visibility",
+       "eventOn": -1,
+       "value": "${_value} > 50 ? 0 : 1"
+      }
+     ]
+    },
+    {
+     "order": 2,
+     "pattern": "/mem.*/",
+     "alias": "MEM",
+     "unit": "bytes",
+     "type": "number",
+     "metricType": "serie",
+     "aggregation": "max",
+     "decimals": 1,
+     "thresholds": [
+      50,
+      80
+     ],
+     "invert": false,
+     "shapeProp": "value",
+     "shapeRegEx": true,
+     "shapeData": [
+      {
+       "pattern": "Server 2",
+       "hidden": false,
+       "style": "strokeColor",
+       "colorOn": "a"
+      }
+     ],
+     "linkProp": "id",
+     "linkData": [
+      {
+       "pattern": "srv2",
+       "hidden": false,
+       "linkUrl": "http://example.com/srv2?v=${_value}",
+       "linkParams": false,
+       "linkOn": "a"
+      }
+     ],
+     "textData": [],
+     "eventData": []
+    },
+    {
+     "order": 3,
+     "pattern": ".*",
+     "alias": "STATUS",
+     "type": "string",
+     "metricType": "table",
+     "refId": "C",
+     "column": "status",
+     "aggregation": "current",
+     "stringThresholds": [
+      "/DOWN/",
+      "/WARN/"
+     ],
+     "invert": false,
+     "colors": [
+      "rgba(50, 172, 45, 0.97)",
+      "rgba(237, 129, 40, 0.89)",
+      "rgba(245, 54, 54, 0.9)"
+     ],
+     "mappingType": 1,
+     "valueData": [
+      {
+       "value": "DOWN",
+       "text": "KO",
+       "hidden": false
+      }
+     ],
+     "shapeData": [
+      {
+       "pattern": "db",
+       "hidden": false,
+       "style": "fillColor",
+       "colorOn": "a"
+      }
+     ],
+     "textData": [
+      {
+       "pattern": "db",
+       "hidden": false,
+       "textReplace": "content",
+       "textPattern": "/.*/",
+       "textOn": "wmd"
+      }
+     ],
+     "eventData": [
+      {
+       "pattern": "db",
+       "hidden": false,
+       "style": "blink",
+       "eventOn": -1,
+       "value": "400"
+      }
+     ]
+    }
+   ]
+  },
+  "options": {}
+ },
+ "frames": [
+  {
+   "refId": "A",
+   "fields": [
+    {
+     "name": "time",
+     "type": "time",
+     "values": [
+      1000,
+      2000,
+      3000
+     ]
+    },
+    {
+     "name": "cpu_srv1",
+     "type": "number",
+     "values": [
+      20,
+      60,
+      90
+     ]
+    }
+   ]
+  },
+  {
+   "refId": "B",
+   "fields": [
+    {
+     "name": "time",
+     "type": "time",
+     "values": [
+      1000,
+      2000,
+      3000
+     ]
+    },
+    {
+     "name": "mem_srv2",
+     "type": "number",
+     "values": [
+      10,
+      30,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "refId": "C",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      3000
+     ]
+    },
+    {
+     "name": "host",
+     "type": "string",
+     "values": [
+      "db1",
+      "db1"
+     ]
+    },
+    {
+     "name": "status",
+     "type": "string",
+     "values": [
+      "UP",
+      "DOWN"
+     ]
+    }
+   ]
+  }
+ ],
+ "mode": "v1",
+ "variables": {
+  "host": [
+   "alpha",
+   "beta"
+  ]
+ }
+}

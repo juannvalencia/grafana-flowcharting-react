@@ -1,0 +1,45 @@
+FlowCharting React
+Copyright Arnaud GENTY and contributors (original FlowCharting plugin)
+
+This product is a fork of FlowCharting (https://github.com/algenty/grafana-flowcharting)
+by Arnaud GENTY, licensed under the Apache License, Version 2.0.
+
+Changes: migration from AngularJS to React for Grafana 13, by Juan A. Nuñez
+(sancho20@gmail.com) with the help of Claude (Anthropic). The design, features and original code belong
+to Arnaud GENTY.
+
+Third-party components
+----------------------
+
+Bundled as files (libs/drawio/, copied unmodified into the plugin package):
+- draw.io viewer, shapes and stencils, and mxGraph 4.2.0 (the version string
+  inside libs/drawio/js/viewer.min.js), (c) JGraph Ltd.
+  Apache License 2.0. https://github.com/jgraph/drawio
+  https://github.com/jgraph/mxgraph
+- jscolor by Jan Odvarko (http://jscolor.com), embedded in viewer.min.js.
+  GNU Lesser General Public License (as stated in the file header).
+  The plugin does not modify it; it is shipped as part of the viewer file.
+
+- The viewer file embeds other libraries, among them spin.js 2.0.0 and pako
+  (names found inside viewer.min.js). See https://github.com/jgraph/drawio.
+
+Bundled into module.js by webpack (taken from the source map of the 1.9.1
+build; licenses as declared by each package; full texts in
+THIRD_PARTY_LICENSES.txt):
+- OpenLayers (ol) 10.11.0, (c) OpenLayers Contributors: BSD-2-Clause.
+- rbush 4.0.1: MIT. quickselect 3.0.0: ISC. (Used by OpenLayers.)
+- chroma-js 2.6.0: BSD-3-Clause and Apache-2.0.
+- chartist 0.11.4: MIT or WTFPL (used here under MIT).
+- pako 2.1.0: MIT and Zlib.
+- acorn 8.19.0: MIT.
+- vkbeautify 0.99.3: MIT.
+- css-loader 7.1.5 and style-loader 4.0.0 (runtime helpers): MIT.
+- @grafana/schema 13.2.4 (one module with the dashboard types):
+  Apache-2.0, (c) Grafana Labs.
+
+The other Grafana packages (@grafana/*), React and @emotion/css are provided
+by Grafana at runtime and are not redistributed in this plugin.
+
+Independent project: not affiliated with, endorsed or sponsored by Grafana
+Labs, JGraph Ltd (draw.io) or the author of the original plugin.
+"Grafana" and "draw.io" are trademarks of their respective owners.

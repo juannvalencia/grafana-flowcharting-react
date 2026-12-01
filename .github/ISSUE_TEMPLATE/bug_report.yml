@@ -1,0 +1,59 @@
+name: Bug report / Informe de fallo
+description: Something does not work as expected / Algo no funciona como debería
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Remove host names, IP addresses, URLs, tokens and API keys before posting.** Security problems: see SECURITY.md, do not open an issue.
+
+        **Quita nombres de equipos, direcciones IP, URL, tokens y claves de API antes de publicar.** Problemas de seguridad: consulta SECURITY.md, no abras un issue.
+  - type: input
+    id: grafana
+    attributes:
+      label: Grafana version / Versión de Grafana
+      placeholder: 13.3.2
+    validations:
+      required: true
+  - type: input
+    id: plugin
+    attributes:
+      label: Plugin version / Versión del plugin
+      placeholder: 1.9.1
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser / Navegador
+    validations:
+      required: true
+  - type: input
+    id: datasource
+    attributes:
+      label: Data source / Origen de datos
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens and what you expected / Qué ocurre y qué esperabas
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Pasos para reproducirlo
+      description: A minimal diagram (XML) and the panel JSON help a lot / Un diagrama mínimo (XML) y el JSON del panel ayudan mucho
+    validations:
+      required: true
+  - type: textarea
+    id: console
+    attributes:
+      label: Browser console errors / Errores de la consola del navegador
+      render: text
+  - type: checkboxes
+    id: clean
+    attributes:
+      label: Confidential data / Datos confidenciales
+      options:
+        - label: I have removed confidential data / He quitado los datos confidenciales
+          required: true

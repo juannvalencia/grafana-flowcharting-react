@@ -1,0 +1,9 @@
+services:
+  grafana:
+    extends:
+      file: .config/docker-compose-base.yaml
+      service: grafana
+    environment:
+      # .config/ allows the old plugin ID; this plugin is flowcharting-react-panel
+      GF_PLUGINS_ALLOW_LOADING_UNSIGNED_PLUGINS: flowcharting-react-panel
+      GF_LOG_FILTERS: plugin.flowcharting-react-panel:debug

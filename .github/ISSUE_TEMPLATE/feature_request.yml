@@ -1,0 +1,14 @@
+name: Feature request / Propuesta
+description: An idea for the plugin / Una idea para el plugin
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you need and why / Qué necesitas y por qué
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How would it work / Cómo funcionaría

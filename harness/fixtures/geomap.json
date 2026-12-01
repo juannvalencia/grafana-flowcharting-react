@@ -1,0 +1,130 @@
+{
+ "panel": {
+  "id": 1,
+  "type": "agenty-flowcharting-panel",
+  "title": "Map",
+  "fieldConfig": {
+   "defaults": {},
+   "overrides": []
+  },
+  "options": {
+   "version": "1.0.3",
+   "flowchartsData": {
+    "flowcharts": [
+     {
+      "name": "Main",
+      "type": "xml",
+      "xml": "<mxGraphModel><root><mxCell id=\"0\"/><mxCell id=\"1\" parent=\"0\"/>\n<mxCell id=\"fw\" value=\"&lt;b&gt;HOST02&lt;/b&gt;\" style=\"rounded=0;whiteSpace=wrap;html=1;fillColor=#A153A0;strokeColor=#ffffff;verticalLabelPosition=bottom;verticalAlign=top;\" vertex=\"1\" parent=\"1\"><mxGeometry x=\"300\" y=\"40\" width=\"80\" height=\"60\" as=\"geometry\"/></mxCell>\n<mxCell id=\"sw\" value=\"host01 \" style=\"rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;verticalLabelPosition=bottom;verticalAlign=top;\" vertex=\"1\" parent=\"1\"><mxGeometry x=\"20\" y=\"40\" width=\"80\" height=\"60\" as=\"geometry\"/></mxCell>\n<mxCell id=\"link\" value=\"18.4\" style=\"endArrow=classic;startArrow=classic;html=1;rounded=0;fillColor=#008a00;strokeColor=#005700;\" edge=\"1\" parent=\"1\" source=\"sw\" target=\"fw\"><mxGeometry relative=\"1\" as=\"geometry\"/></mxCell>\n<mxCell id=\"adaptive\" value=\"adaptive\" style=\"text;html=1;fontColor=light-dark(#111111,#EEEEEE);strokeColor=default;\" vertex=\"1\" parent=\"1\"><mxGeometry x=\"150\" y=\"140\" width=\"80\" height=\"30\" as=\"geometry\"/></mxCell>\n<mxCell id=\"loose\" value=\"\" style=\"endArrow=classic;html=1;\" edge=\"1\" parent=\"1\"><mxGeometry width=\"50\" height=\"50\" relative=\"1\" as=\"geometry\"><mxPoint x=\"60\" y=\"70\" as=\"sourcePoint\"/><mxPoint x=\"340\" y=\"75\" as=\"targetPoint\"/><Array as=\"points\"><mxPoint x=\"200\" y=\"200\"/></Array></mxGeometry></mxCell>\n</root></mxGraphModel>",
+      "colors": "auto",
+      "scale": true,
+      "center": true,
+      "lock": true,
+      "enableAnim": true,
+      "tooltip": true,
+      "map": {
+       "enabled": true,
+       "provider": "osm",
+       "fit": true
+      }
+     }
+    ]
+   },
+   "rulesData": {
+    "rulesData": []
+   }
+  }
+ },
+ "frames": [
+  {
+   "refId": "A",
+   "name": "CPU Usage for all process",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      10,
+      18.4
+     ],
+     "labels": {
+      "host": "HOST02",
+      "item": "CPU Usage for all process"
+     },
+     "config": {
+      "displayNameFromDS": "CPU Usage for all process"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "B",
+   "name": "CPU Usage for all process",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      1000,
+      2000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      5,
+      7
+     ],
+     "labels": {
+      "host": "HOST01",
+      "item": "CPU Usage for all process"
+     },
+     "config": {
+      "displayNameFromDS": "CPU Usage for all process"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "LOC",
+   "name": "locations",
+   "fields": [
+    {
+     "name": "host",
+     "type": "string",
+     "values": [
+      "HOST02",
+      "HOST01",
+      "OTHER"
+     ]
+    },
+    {
+     "name": "location_lat",
+     "type": "string",
+     "values": [
+      "40.4168",
+      "41,3874",
+      "43.36"
+     ]
+    },
+    {
+     "name": "location_lon",
+     "type": "string",
+     "values": [
+      "-3.7038",
+      "2.1686",
+      "-5.84"
+     ]
+    }
+   ]
+  }
+ ]
+}

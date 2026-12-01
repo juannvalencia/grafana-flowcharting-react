@@ -1,0 +1,416 @@
+{
+ "panel": {
+  "id": 1,
+  "type": "agenty-flowcharting-panel",
+  "title": "Map",
+  "fieldConfig": {
+   "defaults": {},
+   "overrides": []
+  },
+  "options": {
+   "version": "1.0.3",
+   "flowchartsData": {
+    "flowcharts": [
+     {
+      "name": "Main",
+      "type": "xml",
+      "xml": "<mxGraphModel><root><mxCell id=\"0\"/><mxCell id=\"1\" parent=\"0\"/>\n<mxCell id=\"fw\" value=\"&lt;b&gt;HOST02&lt;/b&gt;\" style=\"rounded=0;whiteSpace=wrap;html=1;fillColor=#A153A0;strokeColor=#ffffff;verticalLabelPosition=bottom;verticalAlign=top;\" vertex=\"1\" parent=\"1\"><mxGeometry x=\"300\" y=\"40\" width=\"80\" height=\"60\" as=\"geometry\"/></mxCell>\n<mxCell id=\"sw\" value=\"host01 \" style=\"rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;verticalLabelPosition=bottom;verticalAlign=top;\" vertex=\"1\" parent=\"1\"><mxGeometry x=\"20\" y=\"40\" width=\"80\" height=\"60\" as=\"geometry\"/></mxCell>\n<mxCell id=\"link\" value=\"18.4\" style=\"endArrow=classic;startArrow=classic;html=1;rounded=0;fillColor=#008a00;strokeColor=#005700;\" edge=\"1\" parent=\"1\" source=\"sw\" target=\"fw\"><mxGeometry relative=\"1\" as=\"geometry\"/></mxCell>\n<mxCell id=\"adaptive\" value=\"adaptive\" style=\"text;html=1;fontColor=light-dark(#111111,#EEEEEE);strokeColor=default;\" vertex=\"1\" parent=\"1\"><mxGeometry x=\"150\" y=\"140\" width=\"80\" height=\"30\" as=\"geometry\"/></mxCell>\n<mxCell id=\"loose\" value=\"\" style=\"endArrow=classic;html=1;\" edge=\"1\" parent=\"1\"><mxGeometry width=\"50\" height=\"50\" relative=\"1\" as=\"geometry\"><mxPoint x=\"60\" y=\"70\" as=\"sourcePoint\"/><mxPoint x=\"340\" y=\"75\" as=\"targetPoint\"/><Array as=\"points\"><mxPoint x=\"200\" y=\"200\"/></Array></mxGeometry></mxCell>\n</root></mxGraphModel>",
+      "colors": "auto",
+      "scale": true,
+      "center": true,
+      "lock": true,
+      "enableAnim": true,
+      "tooltip": true,
+      "map": {
+       "enabled": true,
+       "provider": "osm",
+       "fit": true
+      }
+     }
+    ]
+   },
+   "rulesData": {
+    "rulesData": [
+     {
+      "alias": "HOST02",
+      "pattern": "CPU Usage for all process",
+      "metricType": "serie",
+      "shapeProp": "id",
+      "eventProp": "id",
+      "shapeData": [
+       {
+        "pattern": "fw",
+        "hidden": false,
+        "colorOn": "a",
+        "style": "fillColor"
+       },
+       {
+        "pattern": "link",
+        "hidden": false,
+        "colorOn": "a",
+        "style": "strokeColor"
+       }
+      ],
+      "textData": [],
+      "linkData": [],
+      "eventData": [
+       {
+        "pattern": "link",
+        "hidden": false,
+        "style": "class_mxEdgeFlowBoth",
+        "eventOn": -1,
+        "value": "90"
+       },
+       {
+        "pattern": "loose",
+        "hidden": false,
+        "style": "class_mxEdgeFlow",
+        "eventOn": -1,
+        "value": "90"
+       }
+      ],
+      "thresholds": [
+       50,
+       80
+      ],
+      "colors": [
+       "rgba(0,200,0,1)",
+       "rgba(237,129,40,1)",
+       "rgba(245,54,54,1)"
+      ],
+      "tooltip": true,
+      "tooltipLabel": "HUB",
+      "tpGraph": true,
+      "tpGraphSize": "100%",
+      "tpGraphType": "line"
+     }
+    ]
+   }
+  }
+ },
+ "frames": [
+  {
+   "refId": "A",
+   "name": "CPU Usage for all process",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      0,
+      1000,
+      2000,
+      3000,
+      4000,
+      5000,
+      6000,
+      7000,
+      8000,
+      9000,
+      10000,
+      11000,
+      12000,
+      13000,
+      14000,
+      15000,
+      16000,
+      17000,
+      18000,
+      19000,
+      20000,
+      21000,
+      22000,
+      23000,
+      24000,
+      25000,
+      26000,
+      27000,
+      28000,
+      29000,
+      30000,
+      31000,
+      32000,
+      33000,
+      34000,
+      35000,
+      36000,
+      37000,
+      38000,
+      39000,
+      40000,
+      41000,
+      42000,
+      43000,
+      44000,
+      45000,
+      46000,
+      47000,
+      48000,
+      49000,
+      50000,
+      51000,
+      52000,
+      53000,
+      54000,
+      55000,
+      56000,
+      57000,
+      58000,
+      59000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      13.0,
+      5.74,
+      6.44,
+      7.04,
+      7.52,
+      7.85,
+      7.99,
+      7.95,
+      7.73,
+      7.33,
+      6.8,
+      6.14,
+      5.42,
+      4.68,
+      3.95,
+      3.29,
+      2.73,
+      10.32,
+      2.07,
+      2.0,
+      2.12,
+      2.42,
+      2.88,
+      3.48,
+      4.16,
+      4.9,
+      5.65,
+      6.35,
+      6.97,
+      7.47,
+      7.81,
+      7.98,
+      7.97,
+      7.77,
+      15.4,
+      6.87,
+      6.24,
+      5.52,
+      4.77,
+      4.04,
+      3.37,
+      2.8,
+      2.36,
+      2.09,
+      2.0,
+      2.1,
+      2.37,
+      2.81,
+      3.39,
+      4.07,
+      4.8,
+      13.55,
+      6.26,
+      6.89,
+      7.41,
+      7.78,
+      7.97,
+      7.98,
+      7.8,
+      7.45
+     ],
+     "labels": {
+      "host": "HOST02",
+      "item": "CPU Usage for all process"
+     },
+     "config": {
+      "displayNameFromDS": "CPU Usage for all process"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "B",
+   "name": "CPU Usage for all process",
+   "fields": [
+    {
+     "name": "Time",
+     "type": "time",
+     "values": [
+      0,
+      1000,
+      2000,
+      3000,
+      4000,
+      5000,
+      6000,
+      7000,
+      8000,
+      9000,
+      10000,
+      11000,
+      12000,
+      13000,
+      14000,
+      15000,
+      16000,
+      17000,
+      18000,
+      19000,
+      20000,
+      21000,
+      22000,
+      23000,
+      24000,
+      25000,
+      26000,
+      27000,
+      28000,
+      29000,
+      30000,
+      31000,
+      32000,
+      33000,
+      34000,
+      35000,
+      36000,
+      37000,
+      38000,
+      39000,
+      40000,
+      41000,
+      42000,
+      43000,
+      44000,
+      45000,
+      46000,
+      47000,
+      48000,
+      49000,
+      50000,
+      51000,
+      52000,
+      53000,
+      54000,
+      55000,
+      56000,
+      57000,
+      58000,
+      59000
+     ]
+    },
+    {
+     "name": "Value",
+     "type": "number",
+     "values": [
+      13.0,
+      5.74,
+      6.44,
+      7.04,
+      7.52,
+      7.85,
+      7.99,
+      7.95,
+      7.73,
+      7.33,
+      6.8,
+      6.14,
+      5.42,
+      4.68,
+      3.95,
+      3.29,
+      2.73,
+      10.32,
+      2.07,
+      2.0,
+      2.12,
+      2.42,
+      2.88,
+      3.48,
+      4.16,
+      4.9,
+      5.65,
+      6.35,
+      6.97,
+      7.47,
+      7.81,
+      7.98,
+      7.97,
+      7.77,
+      15.4,
+      6.87,
+      6.24,
+      5.52,
+      4.77,
+      4.04,
+      3.37,
+      2.8,
+      2.36,
+      2.09,
+      2.0,
+      2.1,
+      2.37,
+      2.81,
+      3.39,
+      4.07,
+      4.8,
+      13.55,
+      6.26,
+      6.89,
+      7.41,
+      7.78,
+      7.97,
+      7.98,
+      7.8,
+      7.45
+     ],
+     "labels": {
+      "host": "HOST01",
+      "item": "CPU Usage for all process"
+     },
+     "config": {
+      "displayNameFromDS": "CPU Usage for all process"
+     }
+    }
+   ]
+  },
+  {
+   "refId": "LOC",
+   "name": "locations",
+   "fields": [
+    {
+     "name": "host",
+     "type": "string",
+     "values": [
+      "HOST02",
+      "HOST01",
+      "OTHER"
+     ]
+    },
+    {
+     "name": "location_lat",
+     "type": "string",
+     "values": [
+      "40.4168",
+      "41,3874",
+      "43.36"
+     ]
+    },
+    {
+     "name": "location_lon",
+     "type": "string",
+     "values": [
+      "-3.7038",
+      "2.1686",
+      "-5.84"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://raw.githubusercontent.com/grafana/grafana/main/docs/sources/developers/plugins/plugin.schema.json",
+  "type": "panel",
+  "name": "FlowCharting React",
+  "id": "flowcharting-react-panel",
+  "info": {
+    "keywords": ["flowchart", "panel", "diagram", "workflow", "floorplan", "map", "organigram", "draw.io", "visio", "mxgraph", "react"],
+    "description": "Colors, animates and annotates a draw.io diagram with your metrics. React port of FlowCharting by Arnaud GENTY (https://github.com/algenty/grafana-flowcharting) for Grafana 13+. Independent, unsigned project. / Colorea, anima y anota un diagrama de draw.io con tus métricas. Migración a React de FlowCharting, de Arnaud GENTY, para Grafana 13+. Proyecto independiente y sin firmar. Apache-2.0.",
+    "author": {
+      "name": "Juan A. Nuñez (React migration of FlowCharting by Arnaud GENTY)",
+      "email": "sancho20@gmail.com"
+    },
+    "logos": {
+      "small": "img/flowcharting-react.svg",
+      "large": "img/flowcharting-react.svg"
+    },
+    "links": [
+      { "name": "FlowCharting original (Arnaud GENTY)", "url": "https://github.com/algenty/grafana-flowcharting" },
+      { "name": "Documentación original", "url": "https://algenty.github.io/flowcharting-repository/" },
+      { "name": "Licencia Apache-2.0", "url": "https://github.com/algenty/grafana-flowcharting/blob/master/LICENSE" }
+    ],
+    "screenshots": [
+      { "name": "Diagram with colored shapes and tooltip", "path": "img/screenshot-diagram.png" },
+      { "name": "Rules editor", "path": "img/screenshot-rules.png" }
+    ],
+    "version": "%VERSION%",
+    "updated": "%TODAY%"
+  },
+  "dependencies": {
+    "grafanaDependency": ">=13.0.0",
+    "plugins": []
+  }
+}
