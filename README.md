@@ -6,7 +6,9 @@
 
 ## English
 
-**FlowCharting React** (`flowcharting-react-panel`) is a Grafana panel plugin that colors, animates and annotates a [draw.io](https://www.drawio.com/) diagram with your metrics. It is a React port of **FlowCharting 0.9.0** by **Arnaud GENTY** ([algenty/grafana-flowcharting](https://github.com/algenty/grafana-flowcharting)), which stopped working in Grafana 11+ because it depended on AngularJS. The design, the features and the original code belong to Arnaud GENTY; this version is only the migration (see [NOTICE](NOTICE)).
+**FlowCharting React** (`flowcharting-react-panel`) is a Grafana panel plugin that colors, animates and annotates a [draw.io](https://www.drawio.com/) diagram with your metrics. It is a fork of **FlowCharting 0.9.0** by **Arnaud GENTY** ([algenty/grafana-flowcharting](https://github.com/algenty/grafana-flowcharting)), which stopped working in Grafana 11+ because it depended on AngularJS. The original design and code are the work of Arnaud GENTY (see [NOTICE](NOTICE)); this version migrates them to React and extends them considerably.
+
+**Main additions to 0.9.0:** several metrics per rule, map background with the shapes at the coordinates of their hosts, editing the diagram in the panel, background image, new tooltips with thresholds and statistics, color actions in events, two-way flow on arrows, rule templates and rules generated from hosts, host selection per rule, live metric filter, diagnostics per rule, view toolbar, default colors for dark themes and interface in four languages. It also changes how event expressions are evaluated (values are data, never code) and fixes several behaviors of the original. Full list: [differences from FlowCharting 0.9.0](docs/manual.en.md#differences-from-flowcharting-090).
 
 ![Diagram with colored shapes and tooltip](src/img/screenshot-diagram.png)
 ![Rules editor](src/img/screenshot-rules.png)
@@ -68,13 +70,15 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). `.npmrc` 
 
 ### License
 
-Apache-2.0 ([LICENSE](LICENSE)). Original work © Arnaud GENTY and contributors. React migration by Juan A. Nuñez, with the help of Claude (Anthropic). Third-party components are listed in [NOTICE](NOTICE) and their license texts are in [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt).
+Apache-2.0 ([LICENSE](LICENSE)). Original work © Arnaud GENTY and contributors. React migration and additions by Juan A. Nuñez, with the help of Claude (Anthropic). Third-party components are listed in [NOTICE](NOTICE) and their license texts are in [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt).
 
 ---
 
 ## Español
 
-**FlowCharting React** (`flowcharting-react-panel`) es un plugin de panel de Grafana que colorea, anima y anota un diagrama de [draw.io](https://www.drawio.com/) con tus métricas. Es una migración a React de **FlowCharting 0.9.0**, de **Arnaud GENTY** ([algenty/grafana-flowcharting](https://github.com/algenty/grafana-flowcharting)), que dejó de funcionar en Grafana 11+ por depender de AngularJS. El diseño, las funciones y el código original son de Arnaud GENTY; esta versión es solo la migración (ver [NOTICE](NOTICE)).
+**FlowCharting React** (`flowcharting-react-panel`) es un plugin de panel de Grafana que colorea, anima y anota un diagrama de [draw.io](https://www.drawio.com/) con tus métricas. Es un fork de **FlowCharting 0.9.0**, de **Arnaud GENTY** ([algenty/grafana-flowcharting](https://github.com/algenty/grafana-flowcharting)), que dejó de funcionar en Grafana 11+ por depender de AngularJS. El diseño y el código originales son obra de Arnaud GENTY (ver [NOTICE](NOTICE)); esta versión los migra a React y los amplía de forma considerable.
+
+**Principales novedades respecto a 0.9.0:** varias métricas por regla, mapa de fondo con las formas en las coordenadas de sus hosts, edición del diagrama en el panel, imagen de fondo, ventanas emergentes nuevas con umbrales y estadísticas, acciones de color en los eventos, flujo en ambos sentidos en las flechas, plantillas de reglas y reglas generadas por host, host por regla, filtro de métricas en vivo, diagnóstico por regla, barra de vista, colores por defecto para temas oscuros e interfaz en cuatro idiomas. También cambia cómo se evalúan las expresiones de los eventos (los valores son datos, nunca código) y corrige varios comportamientos del original. Lista completa: [diferencias con FlowCharting 0.9.0](docs/manual.es.md#diferencias-con-flowcharting-090).
 
 > **Proyecto independiente.** No está afiliado, respaldado ni patrocinado por Grafana Labs, JGraph (draw.io) ni el autor original. Tiene su propio ID de plugin, así que **no** sustituye ni carga los paneles del original `agenty-flowcharting-panel`: los diagramas y las reglas se crean de nuevo (hay una importación manual del JSON de un panel 0.9.0).
 
@@ -133,4 +137,4 @@ Consulta [CONTRIBUTING.md](CONTRIBUTING.md) y [SECURITY.md](SECURITY.md). `.npmr
 
 ### Licencia
 
-Apache-2.0 ([LICENSE](LICENSE)). Obra original © Arnaud GENTY y colaboradores. Migración a React por Juan A. Nuñez, con ayuda de Claude (Anthropic). Los componentes de terceros figuran en [NOTICE](NOTICE) y los textos de sus licencias, en [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt).
+Apache-2.0 ([LICENSE](LICENSE)). Obra original © Arnaud GENTY y colaboradores. Migración a React y ampliaciones de Juan A. Nuñez, con ayuda de Claude (Anthropic). Los componentes de terceros figuran en [NOTICE](NOTICE) y los textos de sus licencias, en [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt).
